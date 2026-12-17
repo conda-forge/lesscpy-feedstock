@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: lesscpy
-  version: 0.15.2
+  version: "0.16.0"
 
 package:
   name: ${{ name|lower }}
@@ -10,10 +10,10 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/${{ name }}-${{ version }}.tar.gz
-  sha256: 4f6b7f34c22c5ce137e7ee280dcb1984ade0d500b6dab591d4a4d84252d18de9
+  sha256: eec6539800029ca33ba1547476deee2ea62924b59904f335c3e43fd3c05de814
 
 build:
-  number: 1
+  number: 0
   noarch: python
   script: ${{ PYTHON }} -m pip install . -vv
   python:
