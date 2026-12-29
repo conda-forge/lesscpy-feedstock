@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: lesscpy
-  version: "0.16.0"
+  version: "0.16.1"
 
 package:
   name: ${{ name|lower }}
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/${{ name }}-${{ version }}.tar.gz
-  sha256: eec6539800029ca33ba1547476deee2ea62924b59904f335c3e43fd3c05de814
+  sha256: 2891bc2ed02c3a98daa3eefdd9f0999783278e84447965ea25a22970602521de
 
 build:
   number: 0
